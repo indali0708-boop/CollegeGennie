@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ColleGenie",
+  "description": "An academic student project featuring engineering admissions prediction and cutoff analysis modeled on historical seat criteria and JoSAA entrance metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
